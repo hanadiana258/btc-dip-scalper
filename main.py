@@ -8,7 +8,7 @@ SLOW = 18
 STAKE_BPS = 4
 TAKE_BPS = 4
 STOP_BPS = 16
-MAX_HOLD = 3
+MAX_HOLD = 5
 MAX_SLIPPAGE_BPS = 100
 
 class ReversalScalper:
