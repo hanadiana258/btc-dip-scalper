@@ -5,10 +5,10 @@ import makefun_bars
 
 FAST = 5
 SLOW = 18
-STAKE_BPS = 8
-TAKE_BPS = 8
-STOP_BPS = 16
-MAX_HOLD = 10
+STAKE_BPS = 10
+TAKE_BPS = 10
+STOP_BPS = 8
+MAX_HOLD = 3
 MAX_SLIPPAGE_BPS = 100
 
 class ReversalScalper:
